@@ -1,1 +1,1 @@
-Welcome to the aw2-cloud-practitioner-essentials wiki!
+# Resumo do curso AWS Cloud Practitioner Essentials (Portuguese) para preparação para certificação
