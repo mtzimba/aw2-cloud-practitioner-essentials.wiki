@@ -1,0 +1,1 @@
+Fonte: [AWS Cloud Practitioner Essentials (Portuguese)](https://www.aws.training/Details/eLearning?id=62551)
