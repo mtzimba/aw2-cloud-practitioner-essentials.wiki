@@ -112,3 +112,15 @@ O Amazon RDS está disponível em seis mecanismos de banco de dados, que otimiza
 O Amazon Aurora é um banco de dados relacional de suporte empresarial. É compatível com os bancos de dados relacionais do mySQL e PostgreSQL. É até cinco vezes mais rápido do que os bancos de dados MySQL padrão e até três vezes mais rápido do que os bancos de dados PostgreSQL padrão.  
 
 Leve o Amazon Aurora em consideração se suas cargas de trabalho exigem alta disponibilidade. Ele replica seis cópias de seus dados em três zonas de disponibilidade e faz backup contínuo de seus dados para o Amazon S3.  
+
+## Amazon DynamoDB
+
+O Amazon DynamoDB é um serviço de banco de dados de chave-valor. Ele entrega uma performance de um dígito de milissegundo em qualquer dimensionamento.  
+
+O DynamoDB não tem um servidor, o que significa que você não precisa provisionar, corrigir ou gerenciar servidores. Você também não precisa instalar, manter ou operar o software.  
+
+À medida que o tamanho do seu banco de dados diminui ou aumenta, o DynamoDB é dimensionado automaticamente para ajustar as alterações na capacidade e, ao mesmo tempo, manter a performance consistente.   
+
+## Amazon Redshift
+
+O Amazon Redshift é um serviço de data warehousing (armazém de dados) que você pode usar para análise de big data. Ele oferece a capacidade de coletar dados de muitas fontes além de ajudar a entender relacionamentos e tendências em todos os seus dados.  
