@@ -124,3 +124,10 @@ O DynamoDB não tem um servidor, o que significa que você não precisa provisio
 ## Amazon Redshift
 
 O Amazon Redshift é um serviço de data warehousing (armazém de dados) que você pode usar para análise de big data. Ele oferece a capacidade de coletar dados de muitas fontes além de ajudar a entender relacionamentos e tendências em todos os seus dados.  
+
+## AWS Database Migration Service (AWS DMS)
+
+O AWS Database Migration Service (AWS DMS) permite migrar bancos de dados relacionais, bancos de dados não relacionais e outros tipos de armazenamentos de dados.  
+
+Durante a migração, o banco de dados de origem permanece operacional, reduzindo o tempo de inatividade em qualquer aplicação que dependa do banco de dados.  
+
