@@ -9,3 +9,26 @@
 5. Pare de investir dinheiro em administração e manutenção de datacenters - Foco no negócio e não na infraestrutura
 6. Torne-se global em minutos - menor latência para os cliente
 
+## Aspectos econômicos da AWS
+
+Conceito do custo total (TCO)
+ - Despesas operacionais (OpEx)
+ - Despesas de capital (CapEx)
+ - Custos de mão de obra associados a operações on-premises
+ - Impactos do custos de licenciamento de software
+
+Operações de redução de custos:
+ - Dimensionamento correto da infra]
+ - Automação
+ - Redução do escopo de conformidade
+ - Managed Services
+
+Principio de design de arquitetura em nuvem
+ - Design à prova de falhas
+ - Componentes desacoplados versus arquitetura monolítica
+ - Implemente elasticidade na nuvem versus on-premises
+ - Pense paralelo
+
+
+
+
