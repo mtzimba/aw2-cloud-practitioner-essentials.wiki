@@ -51,6 +51,28 @@ Uma implantação híbrida é uma maneira de conectar infraestrutura e aplicaç�
 ### On-premises 
 Às vezes, a implantação de recursos on-premises com o uso de ferramentas de gerenciamento de recursos e virtualização é chamada de “nuvem privada”. A implantação on-premises não fornece muitos benefícios como a computação em nuvem, mas algumas vezes é procurada por fornecer recursos dedicados. Na maioria dos casos, este modelo de implantação é igual à infraestrutura de TI herdada, pois usa tecnologias de gerenciamento e virtualização de aplicações para tentar aumentar a utilização de recursos.
 
+# Module 2: Security Concepts
+
+Modelo de responsabilidade compartilhada
+
+O AWS Artifact oferece acesso sob demanda a relatórios de seguranças e conformidade da AWS
+
+Cliente: Segurança na Nuvem
+AWS - Segurança da Nuvem
+
+Criptografia de Dados em Transito (passam de um local para outro)
+Criptografia de dados em repouso ( dados armazenados)
+
+Conceito do menor privilégio - Tudo é negado até que libere
+
+AWS CloudTrail é um serviço que registra chamadas de API da AWS
+
+AWS Config é um serviço para avaliar, analisar e auditar as configurações dos recursos da AWS
+
+AWS Health mostra continuamente a disponibilidade dos recursos da AWS
+
+
+
 Fontes: 
 https://docs.aws.amazon.com/pt_br/whitepapers/latest/aws-overview/introduction.html
 https://aws.amazon.com/pt/getting-started/cloud-essentials/
