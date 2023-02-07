@@ -51,6 +51,24 @@ Uma implantação híbrida é uma maneira de conectar infraestrutura e aplicaç�
 ### On-premises 
 Às vezes, a implantação de recursos on-premises com o uso de ferramentas de gerenciamento de recursos e virtualização é chamada de “nuvem privada”. A implantação on-premises não fornece muitos benefícios como a computação em nuvem, mas algumas vezes é procurada por fornecer recursos dedicados. Na maioria dos casos, este modelo de implantação é igual à infraestrutura de TI herdada, pois usa tecnologias de gerenciamento e virtualização de aplicações para tentar aumentar a utilização de recursos.
 
+## Infraestrutura Global
+
+### Regiões
+Uma Região da AWS é um local físico no mundo onde há várias zonas de disponibilidade. Cada Região da Amazon é completamente independente e projetada para ser totalmente isolada das outras. Isso proporciona a maior tolerância a falhas e estabilidade possível.
+
+### Zonas de Disponibilidade (AZs)
+As zonas de disponibilidade consistem em um ou mais datacenters separados, cada um com energia, rede e conectividade redundantes, alojados em instalações distintas. Essas zonas de disponibilidade oferecem a capacidade de operar aplicações e bancos de dados de produção mais altamente disponíveis, tolerantes a falhas e escaláveis do que seria possível em um único datacenter.
+Cada zona de disponibilidade é isolada, mas as zonas de disponibilidade de uma região são conectadas por meio de links de baixa latência.
+
+##  Cloud Value Framework
+Permite que organizações construam um caso de negócio abrangente para computação em nuvem, medindo seu progresso em 4 dimensões de valor.
+
+1. Economia de custos
+2. Produtividade da equipe
+3. Resiliência operacional
+4. Agilidade nos negócios
+
+
 # Module 2: Security Concepts
 
 Modelo de responsabilidade compartilhada
