@@ -89,6 +89,15 @@ AWS Config é um serviço para avaliar, analisar e auditar as configurações do
 
 AWS Health mostra continuamente a disponibilidade dos recursos da AWS
 
+AWS IAM - Identify and Access management
+
+ - Uso de MFA - Autenticação com multifator. Não usar o usuário root para atividades diárias
+ - Usuários
+ - Grupos
+ - Perfis
+ - Políticas (gerenciadas e não gerenciadas)
+
+
 
 
 Fontes: 
