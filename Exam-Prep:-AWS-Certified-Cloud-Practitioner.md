@@ -97,6 +97,14 @@ AWS IAM - Identify and Access management
  - Perfis
  - Políticas (gerenciadas e não gerenciadas)
 
+## Segurança de Rede
+
+ - Grupo de segurança
+      Permite o tráfego com base: Porta, Protocolo e Origem e Destino. (Nível de instância)
+ - Lista de controle de acesso à rede (ACLs)
+      Controle o trafego com base: Porta, Protocolo e Origem e Destino. (Nível de Subnet)
+ - AWS WAF (web application firewall)
+      Filtra o trafego de rede em: endereços IP, cabeçalhos HTTP, Corpo HTTO e String de URI
 
 
 
