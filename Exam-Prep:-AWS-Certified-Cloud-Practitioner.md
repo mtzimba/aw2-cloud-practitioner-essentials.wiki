@@ -106,6 +106,30 @@ AWS IAM - Identify and Access management
  - AWS WAF (web application firewall)
       Filtra o trafego de rede em: endereços IP, cabeçalhos HTTP, Corpo HTTO e String de URI
 
+# Module 3: Tecnologia
+
+## Métodos de implantação
+
+APis e SDK
+AWS CLI
+AWS Console
+INfra como código  (IAC)
+
+## Opções de conexão
+ - Rede Privada (VPN)
+ - AWS Direct Connect
+ - Internet Pública
+
+Componentes necessários para criar uma conexão Site-to-Site VPN bem-sucedida na AWS:
+ - Gateway do cliente
+ - Virtual private gateway
+
+Principais serviços da AWS
+ - Computação
+     Entender os tipos de instâncias
+ - Armazenamento
+ - Redes
+ - Banco de Dados
 
 
 Fontes: 
